@@ -1,0 +1,31 @@
+year,country,indicator,indicator_code,value_pct,unit
+2015,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,5.09,percent
+2015,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2.1,percent
+2015,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.1,percent
+2016,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,4.45,percent
+2016,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2.09,percent
+2016,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.44,percent
+2017,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,5.81,percent
+2017,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,3.87,percent
+2017,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.41,percent
+2018,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,4.84,percent
+2018,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,0.88,percent
+2018,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.3,percent
+2019,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,4.41,percent
+2019,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,0.66,percent
+2019,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.33,percent
+2020,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,-5.46,percent
+2020,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,-1.14,percent
+2020,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,4.54,percent
+2021,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,3.32,percent
+2021,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2.48,percent
+2021,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,4.64,percent
+2022,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,9.03,percent
+2022,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,3.38,percent
+2022,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.93,percent
+2023,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,3.54,percent
+2023,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2.49,percent
+2023,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.86,percent
+2024,Malaysia,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,5.11,percent
+2024,Malaysia,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,1.83,percent
+2024,Malaysia,"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,3.85,percent
