@@ -3,6 +3,20 @@
 
 Interactive financial and economic dashboards for non-technical audiences and managers, built by **Abul Hosen** (Bachelor of Finance (Islamic Finance), Albukhary International University, Kedah, Malaysia).
 
+## Dashboard preview
+
+![Malaysia Economic Dashboard, 2015-2024: KPI cards for GDP growth, inflation and unemployment, with line, area and bar charts](images/dashboard.png)
+
+The dashboard above is the visual output of this project: headline KPI cards for 2024 (GDP growth **5.11%**, inflation **1.83%**, unemployment **3.85%**), a GDP growth vs inflation line chart showing the 2020 contraction (-5.46%) and 2022 rebound (9.03%), an unemployment chart peaking at 4.64% in 2021, and GDP growth by year as bars. Open `dashboard_preview.html` in a browser for the same dashboard with hover values on every chart point, no Tableau installation needed.
+
+### Individual charts
+
+![GDP growth vs inflation line chart, Malaysia 2015-2024](images/chart_gdp_inflation.png)
+
+![Unemployment rate chart, Malaysia 2015-2024](images/chart_unemployment.png)
+
+![GDP growth by year bar chart, Malaysia 2015-2024](images/chart_gdp_bars.png)
+
 ## What this project shows
 - How to turn published economic indicators into a manager-friendly Tableau dashboard: headline KPIs first, trend second, detail on demand.
 - A dashboard-ready dataset for Malaysia, 2015-2024, with three indicators that managers actually ask about: GDP growth, inflation and unemployment.
@@ -23,7 +37,12 @@ Interactive financial and economic dashboards for non-technical audiences and ma
 | `tableau/workbook_specification.md` | Full build spec: sheets, fields, calculations, filters, actions |
 | `tableau/calculated_fields.md` | Copy-paste Tableau calculated field formulas |
 | `tableau/Malaysia_Economic_Dashboard.twb` | Tableau workbook XML skeleton pointing at the CSV extract |
-| `dashboard_preview.html` | Standalone interactive preview (no Tableau needed) |
+| `images/dashboard.png` | Full dashboard image: KPI cards, line, area and bar charts |
+| `images/chart_gdp_inflation.png` | GDP growth vs inflation chart |
+| `images/chart_unemployment.png` | Unemployment rate chart |
+| `images/chart_gdp_bars.png` | GDP growth by year bar chart |
+| `dashboard_preview.html` | Standalone dashboard preview with charts and hover values (no Tableau needed) |
+| `scripts/build_dashboard_images.py` | Regenerates dashboard/chart PNGs and the HTML preview from the CSV |
 | `docs/dashboard_design_guide.md` | Design choices for non-technical managers |
 | `docs/data_dictionary.md` | Indicator definitions, codes, units, source |
 | `scripts/build_excel_workbook.py` | Regenerates the Excel version of the dataset with KPI sheet |
