@@ -1,0 +1,37 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tableau workbook skeleton. Open in Tableau Desktop, reconnect to
+     ../data/malaysia_indicators_long_2015_2024.csv, then build the sheets
+     exactly as specified in workbook_specification.md. A .twb is XML;
+     Tableau adds the full worksheet definitions on first save. -->
+<workbook original-version="18.1" source-build="2024.1.0" version="18.1">
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+  </preferences>
+  <datasources>
+    <datasource caption="Malaysia Indicators 2015-2024" inline="true" name="federated.malaysia" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="malaysia_indicators_long_2015_2024.csv" name="textscan.malaysia">
+            <connection class="textscan" directory="../data" filename="malaysia_indicators_long_2015_2024.csv" />
+          </named-connection>
+        </named-connections>
+      </connection>
+      <aliases enabled="yes" />
+      <column caption="Year" datatype="integer" name="[year]" role="dimension" type="quantitative" />
+      <column caption="Indicator" datatype="string" name="[indicator]" role="dimension" type="nominal" />
+      <column caption="Value %" datatype="real" name="[value_pct]" role="measure" type="quantitative" />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="KPI_GDP" />
+    <worksheet name="KPI_Inflation" />
+    <worksheet name="KPI_Unemployment" />
+    <worksheet name="Trend_All_Indicators" />
+    <worksheet name="Bars_By_Year" />
+    <worksheet name="Data_Table" />
+  </worksheets>
+  <dashboards>
+    <dashboard name="Malaysia Economic Dashboard" />
+  </dashboards>
+</workbook>
